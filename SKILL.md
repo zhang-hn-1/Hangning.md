@@ -32,3 +32,4 @@ description: Use this playbook to plan research comparisons, document reproducib
 - [写作、图表与复现](references/writing-and-reproducibility.md)
 - [科研工作方法 48 项清单](references/research-skills-catalog.md)
 - [论文叙事与证据清单](references/paper-narrative.md)
+- [用顶会论文拆解引言、Related Work 和创新点](references/intro-related-work-gap.md)：倒漏斗写法、按流派整理贡献与局限、六会首轮样本。
