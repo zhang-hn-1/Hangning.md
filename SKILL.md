@@ -30,3 +30,5 @@ description: Use this playbook to plan research comparisons, document reproducib
 ## 可复用清单
 - [用实验区分两种解释](references/experiment-design.md)
 - [写作、图表与复现](references/writing-and-reproducibility.md)
+- [科研工作方法 48 项清单](references/research-skills-catalog.md)
+- [论文叙事与证据清单](references/paper-narrative.md)
