@@ -26,3 +26,7 @@ description: Use this playbook to plan research comparisons, document reproducib
 ## 积累可复用的方法
 
 一条笔记记录一个判断：原来怎么想、什么证据改变了判断、适用边界是什么、下次如何验证。把个人总结、引用和团队规则分别标记。
+
+## 可复用清单
+- [用实验区分两种解释](references/experiment-design.md)
+- [写作、图表与复现](references/writing-and-reproducibility.md)
