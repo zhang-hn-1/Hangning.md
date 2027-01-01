@@ -20,7 +20,7 @@ description: Use this playbook to plan research comparisons, document reproducib
 ## 写论文与读论文
 
 - 引言按“场景 → 已有方法 → 未解决的问题 → 本文方案 → 证据”组织。每张图表回答一个问题，排版按目标版面检查；图改动后保留 SVG、PDF、PNG。
-- 神经网络结构图优先使用 [PlotNeuralNet](https://github.com/HarisIqbal88/PlotNeuralNet)（Python 生成 LaTeX/TikZ）；核对张量尺寸、分支、数据流和目标版式，保留可编辑源文件及 PDF、SVG、PNG。非网络流程图按需要选择其他工具。
+- 神经网络结构图优先使用 [PlotNeuralNet](https://github.com/HarisIqbal88/PlotNeuralNet)（Python 生成 LaTeX/TikZ）；核对张量尺寸、分支、数据流和目标版式，保留可编辑源文件及 PDF、SVG、PNG。非网络流程图按需要选择其他工具。 编译在独立构建目录运行 Python 生成器和 LaTeX，保留 `.py`、`.tex` 与依赖宏；不要在论文源码目录运行上游 [`tikzmake.sh`](https://github.com/HarisIqbal88/PlotNeuralNet/blob/master/tikzmake.sh)，该脚本会通配删除当前目录的 `.tex` 等文件。
 - 阅读先判断相关性，再找主要实验的证据，最后追方法到公式或实现。笔记结尾写清可以借鉴什么、哪些条件不能照搬。
 - 核查引用时分两步：文献和元数据是否真实，具体内容是否支持正文那句话。投稿前再查正文、图表和附录的符号、数字、分母及结论是否一致。
 
